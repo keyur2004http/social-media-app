@@ -12,7 +12,6 @@ const Login = () => {
     e.preventDefault();
 
     try {
-
       const response = await loginUser(
         email,
         password
