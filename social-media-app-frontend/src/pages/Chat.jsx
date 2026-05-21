@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import SockJS from 'sockjs-client';
 import { Client } from '@stomp/stompjs';
 import { getAllUsers, getMessages } from "../services/api";
-
 const Chat = () => {
   const [message, setMessage] = useState("");
   const [messages, setMessages] = useState([]);

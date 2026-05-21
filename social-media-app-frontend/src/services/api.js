@@ -16,7 +16,6 @@ export const registerUser = async (
       password
     }
   );
-
   return response.data;
 };
 
@@ -32,7 +31,6 @@ export const loginUser = async (
       password
     }
   );
-
   return response.data;
 };
 
